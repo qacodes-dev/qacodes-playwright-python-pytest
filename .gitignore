@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/bin/
+.pytest_cache/
+.mypy_cache/
+
+# Environment config (never commit secrets)
+.env
+env/*.env
+
+# Playwright
+node_modules/
+playwright-report/
+test-results/
+
+# Generated reports
+reports/
+!reports/.gitkeep
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
